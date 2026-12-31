@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.2",
+  "versionCode": 10,
+  "versionName": "1.3",
   "apkUrl": "https://cdn.jsdelivr.net/gh/PUTOROGA/putoroga-monitor@main/PUTOROGA-monitor.apk",
-  "notes": "JC Monitor 1.2：修复 50% 价格警告锁死。新增可信价格基线与历史中位数基线，连续多轮异常后正确价也能自动恢复；自检通过时连续两轮解析一致即采信恢复。含 1.1 币种锁定 USD 与配送邮编自检。覆盖升级保留已填数据。"
+  "notes": "JC Monitor 1.3：新增人工基准价。Listing 编辑里可填基准价（USD），对照权重最高：接近基准直接恢复、远离基准判异常保留，基准过期会提醒更新。未填基准时用自动可信基线，历史中位数仅迁移兜底。含币种锁定 USD 与配送邮编自检。覆盖升级保留已填数据。"
 }
