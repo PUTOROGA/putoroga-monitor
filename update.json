@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.0",
+  "versionCode": 8,
+  "versionName": "1.1",
   "apkUrl": "https://cdn.jsdelivr.net/gh/PUTOROGA/putoroga-monitor@main/PUTOROGA-monitor.apk",
-  "notes": "JC Monitor 正式版 1.0：磨砂毛玻璃界面、新图标、回传/邮编/库存修复。覆盖升级保留已填数据。"
+  "notes": "JC Monitor 1.1：修复价格抓取异常。币种锁定 USD、英文页面，配送邮编自检（不对自动重切再查）；价格只认核心价格/购买框区域，异常或未知时保留上次值并在回传中标注币种与配送地。覆盖升级保留已填数据。"
 }
